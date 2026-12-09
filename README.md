@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Furkan Köykıran
+# Hi, I'm Teymur Babayev
 
 ### MCP Servers | AI Agents | Developer Tools | Python Automation | Trading Systems
 
@@ -24,10 +24,10 @@
 ```python
 class Developer:
     def __init__(self):
-        self.name = "Furkan Köykıran"
+        self.name = "Teymur Babayev"
         self.role = "Software Developer · MCP Servers & AI Agents"
         self.status = "Recent graduate · Open to work"
-        self.location = "Türkiye · Open to remote"
+        self.location = "Azerbaijan · Open to remote"
         self.focus = [
             "Model Context Protocol (MCP) Servers",
             "AI Agents & LLM Tooling",
